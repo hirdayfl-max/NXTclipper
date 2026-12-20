@@ -1,5 +1,5 @@
 CLIP STUDIO - ANDROID PROJECT
-
+APK BY HIRDAY
 This is an Android application project assembled from the supplied
 ClipStudioActivity.java source.
 
